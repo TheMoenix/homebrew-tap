@@ -1,8 +1,8 @@
 class Keyq < Formula
   desc "Locks command-line logins behind Touch ID"
   homepage "https://github.com/TheMoenix/keyq"
-  url "https://github.com/TheMoenix/keyq/releases/download/v0.1.0/keyq-0.1.0.tar.gz"
-  sha256 "c3d1592b1fb302d7426b7f2fe686a6c94c14aed9c09ee70b2932951130f77d0e"
+  url "https://github.com/TheMoenix/keyq/releases/download/v0.1.1/keyq-0.1.1.tar.gz"
+  sha256 "dd64556f41dc986e7250185aa17cca61b55db1741ca8de86f8ccf28a63b52932"
   license "MIT"
 
   depends_on arch: :arm64
